@@ -1,0 +1,9 @@
+﻿# Resultados de compilação
+bin/
+obj/
+
+# Configurações do Rider
+.idea/
+
+# Preferências locais do usuário
+*.user

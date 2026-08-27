@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortalCorporativo", "PortalCorporativo.csproj", "{67776E7F-7307-4881-A070-34374BAE3F5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67776E7F-7307-4881-A070-34374BAE3F5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67776E7F-7307-4881-A070-34374BAE3F5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67776E7F-7307-4881-A070-34374BAE3F5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67776E7F-7307-4881-A070-34374BAE3F5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+﻿@model List<PortalCorporativo.Models.ServicoModel>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container">
+
+    <div class="row row-cols-1 row-cols-md-3 g-3">
+        @foreach (var servico in Model)
+        {
+            <div class="col">
+                <partial name="_CardServico" model="servico"/>
+            </div>
+        }
+    </div>
+</div>
